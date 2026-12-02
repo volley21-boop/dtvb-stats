@@ -1,0 +1,55 @@
+
+name: DTVB STATS - Mise a jour automatique
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Recuperer le projet
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dependances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install beautifulsoup4 requests
+
+      - name: Importer les calendriers
+        run: python importer_multi_dtvb.py
+
+      - name: Actualiser les classements
+        run: python actualiser_classements_dtvb.py
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparer le site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publier le site
+        uses: actions/deploy-pages@v4
