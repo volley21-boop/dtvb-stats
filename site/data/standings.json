@@ -1,0 +1,421 @@
+{
+  "source": "MatchKOP — classements publics non officiels",
+  "updated_at": "2026-12-02T13:36:22.925700+00:00",
+  "competition_count": 7,
+  "competitions": [
+    {
+      "code": "PNF",
+      "name": "Pré-nationale féminine",
+      "url": "https://matchkop.com/volley/competition/prenational-feminine-volley-2026-2027",
+      "calculated_at": "29 novembre 2026",
+      "rows": [
+        {
+          "rank": "1er",
+          "team": "Asptt Besancon",
+          "played": 6,
+          "wins": 5,
+          "losses": 1
+        },
+        {
+          "rank": "2e",
+          "team": "Dijon Talant Volley-Ball",
+          "played": 6,
+          "wins": 5,
+          "losses": 1
+        },
+        {
+          "rank": "3e",
+          "team": "Pays de Salins Volley-Ball",
+          "played": 6,
+          "wins": 5,
+          "losses": 1
+        },
+        {
+          "rank": "4e",
+          "team": "Besancon Volley-Ball 3",
+          "played": 6,
+          "wins": 4,
+          "losses": 2
+        },
+        {
+          "rank": "5e",
+          "team": "Volley Saint Vitois",
+          "played": 5,
+          "wins": 3,
+          "losses": 2
+        },
+        {
+          "rank": "6e",
+          "team": "Volley Club Chenove 2",
+          "played": 6,
+          "wins": 1,
+          "losses": 5
+        },
+        {
+          "rank": "7e",
+          "team": "VBC Chalon sur Saone 2",
+          "played": 5,
+          "wins": 2,
+          "losses": 3
+        },
+        {
+          "rank": "8e",
+          "team": "VB Sennecey le Grand Canton",
+          "played": 6,
+          "wins": 2,
+          "losses": 4
+        },
+        {
+          "rank": "9e",
+          "team": "Creusot Volley-Ball",
+          "played": 6,
+          "wins": 1,
+          "losses": 5
+        },
+        {
+          "rank": "10e",
+          "team": "Avant-Garde Municip Vesoul",
+          "played": 6,
+          "wins": 1,
+          "losses": 5
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.256453+00:00",
+      "status": "ok"
+    },
+    {
+      "code": "RFA",
+      "name": "Régionale féminine — Poule A",
+      "url": "https://matchkop.com/volley/equipe/volley-club-maconnais-femmes",
+      "calculated_at": "22 novembre 2026",
+      "rows": [
+        {
+          "rank": "1er",
+          "team": "CS Fontaine les Dijon 2",
+          "played": 4,
+          "wins": 4,
+          "losses": 0
+        },
+        {
+          "rank": "2e",
+          "team": "Volley Club Maconnais",
+          "played": 4,
+          "wins": 3,
+          "losses": 1
+        },
+        {
+          "rank": "3e",
+          "team": "Dijon Talant Volley-Ball 2",
+          "played": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "rank": "4e",
+          "team": "Sens Volley 89 - 2",
+          "played": 4,
+          "wins": 1,
+          "losses": 3
+        },
+        {
+          "rank": "5e",
+          "team": "Asptt Besancon 2",
+          "played": 4,
+          "wins": 0,
+          "losses": 4
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.392870+00:00",
+      "status": "ok"
+    },
+    {
+      "code": "Départemental féminin",
+      "name": "Championnat Départemental féminin (équipes 1 et 2)",
+      "url": "https://matchkop.com/volley/competition/championnat-departemental-feminin-volley-2026-2027",
+      "calculated_at": "2 décembre 2026",
+      "rows": [
+        {
+          "rank": "1er",
+          "team": "Dijon Talant Volley-Ball 1",
+          "played": 5,
+          "wins": 5,
+          "losses": 0
+        },
+        {
+          "rank": "2e",
+          "team": "Asptt Dijon",
+          "played": 5,
+          "wins": 5,
+          "losses": 0
+        },
+        {
+          "rank": "3e",
+          "team": "MJC Dole",
+          "played": 3,
+          "wins": 3,
+          "losses": 0
+        },
+        {
+          "rank": "4e",
+          "team": "VAROIS et CHAIGNOT",
+          "played": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "rank": "5e",
+          "team": "Volley Club Chenove",
+          "played": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "rank": "6e ou 7e",
+          "team": "Volley Beaune",
+          "played": 3,
+          "wins": 0,
+          "losses": 3
+        },
+        {
+          "rank": "6e ou 7e",
+          "team": "Buxy Volley Team",
+          "played": 3,
+          "wins": 0,
+          "losses": 3
+        },
+        {
+          "rank": "8e",
+          "team": "Club Spor. Fontaine les Dijon",
+          "played": 4,
+          "wins": 0,
+          "losses": 4
+        },
+        {
+          "rank": "9e",
+          "team": "Dijon Talant Volley-Ball 2",
+          "played": 3,
+          "wins": 0,
+          "losses": 3
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.479619+00:00",
+      "status": "ok"
+    },
+    {
+      "code": "DMA",
+      "name": "Départemental masculin — Poule A",
+      "url": "https://matchkop.com/volley/competition/championnat-departemental-masculin-poule-a-volley-2026-2027",
+      "calculated_at": "Date non indiquée",
+      "rows": [
+        {
+          "rank": "1er",
+          "team": "CS Fontaine les Dijon 1",
+          "played": 4,
+          "wins": 4,
+          "losses": 0
+        },
+        {
+          "rank": "2e",
+          "team": "Asptt Dijon 1",
+          "played": 3,
+          "wins": 3,
+          "losses": 0
+        },
+        {
+          "rank": "3e ou 4e",
+          "team": "Volley Beaune",
+          "played": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "rank": "3e ou 4e",
+          "team": "Dijon Talant Volley-Ball 1",
+          "played": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "rank": "5e",
+          "team": "Chevigny Loisirs et Sports",
+          "played": 4,
+          "wins": 1,
+          "losses": 3
+        },
+        {
+          "rank": "6e",
+          "team": "Quetigny",
+          "played": 5,
+          "wins": 2,
+          "losses": 3
+        },
+        {
+          "rank": "7e",
+          "team": "VC Vingeanne - Fontaine-Française",
+          "played": 4,
+          "wins": 0,
+          "losses": 4
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.587504+00:00",
+      "status": "ok"
+    },
+    {
+      "code": "RMA",
+      "name": "Régionale masculine — Poule A",
+      "url": "https://matchkop.com/volley/competition/regionale-masculine-poule-a-volley-2026-2027",
+      "calculated_at": "29 novembre 2026",
+      "rows": [
+        {
+          "rank": "1er",
+          "team": "Dijon Talant Volley-Ball",
+          "played": 6,
+          "wins": 6,
+          "losses": 0
+        },
+        {
+          "rank": "2e",
+          "team": "Buxy Volley Team",
+          "played": 6,
+          "wins": 5,
+          "losses": 1
+        },
+        {
+          "rank": "3e",
+          "team": "Volley Club Chenove 3",
+          "played": 6,
+          "wins": 5,
+          "losses": 1
+        },
+        {
+          "rank": "4e",
+          "team": "Creusot Volley-Ball",
+          "played": 6,
+          "wins": 4,
+          "losses": 2
+        },
+        {
+          "rank": "5e",
+          "team": "CS Fontaine les Dijon 3",
+          "played": 6,
+          "wins": 2,
+          "losses": 4
+        },
+        {
+          "rank": "6e",
+          "team": "Volley Club Maconnais 2",
+          "played": 6,
+          "wins": 2,
+          "losses": 4
+        },
+        {
+          "rank": "7e ou 8e",
+          "team": "Union Sportive de Joigny VB",
+          "played": 6,
+          "wins": 0,
+          "losses": 6
+        },
+        {
+          "rank": "7e ou 8e",
+          "team": "VB Sennecey le Grand Canton 2",
+          "played": 6,
+          "wins": 0,
+          "losses": 6
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.660109+00:00",
+      "status": "ok"
+    },
+    {
+      "code": "DMB",
+      "name": "Départemental masculin — Poule B",
+      "url": "https://matchkop.com/volley/equipe/dijon-talant-volley-ball-hommes-2",
+      "calculated_at": "2 décembre 2026",
+      "rows": [
+        {
+          "rank": "1er",
+          "team": "Avum 1",
+          "played": 7,
+          "wins": 5,
+          "losses": 2
+        },
+        {
+          "rank": "2e",
+          "team": "Quetigny 1",
+          "played": 4,
+          "wins": 4,
+          "losses": 0
+        },
+        {
+          "rank": "3e",
+          "team": "Chatillon sur Seine",
+          "played": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "rank": "4e",
+          "team": "Pouilly 2",
+          "played": 5,
+          "wins": 1,
+          "losses": 4
+        },
+        {
+          "rank": "5e",
+          "team": "Dijon Talant Volley-Ball 2",
+          "played": 4,
+          "wins": 0,
+          "losses": 4
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.836928+00:00",
+      "status": "ok"
+    },
+    {
+      "code": "F8B",
+      "name": "M18 féminin Access — Phase 1 — Poule B",
+      "url": "https://matchkop.com/volley/competition/m18-feminin-access-phase-1-poule-b-volley-2026-2027",
+      "calculated_at": "22 novembre 2026",
+      "rows": [
+        {
+          "rank": "1er ou 2e",
+          "team": "Union Sportive de Joigny VB",
+          "played": 3,
+          "wins": 2,
+          "losses": 1
+        },
+        {
+          "rank": "1er ou 2e",
+          "team": "Asptt Dijon",
+          "played": 3,
+          "wins": 2,
+          "losses": 1
+        },
+        {
+          "rank": "3e",
+          "team": "Volley Club Chenove",
+          "played": 3,
+          "wins": 2,
+          "losses": 1
+        },
+        {
+          "rank": "4e",
+          "team": "Dijon Talant Volley-Ball",
+          "played": 3,
+          "wins": 1,
+          "losses": 2
+        },
+        {
+          "rank": "5e",
+          "team": "Club Spor. Fontaine les Dijon",
+          "played": 2,
+          "wins": 0,
+          "losses": 2
+        }
+      ],
+      "fetched_at": "2026-12-02T13:36:22.925493+00:00",
+      "status": "ok"
+    }
+  ],
+  "errors": []
+}

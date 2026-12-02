@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DTVB STATS — Saison 2026–2027</title>
+<style>
+:root{--bg:#f4f6fa;--panel:#fff;--ink:#172033;--muted:#667085;--line:#e6eaf0;--accent:#173f78;--accent2:#e8eff9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#102f5d,#245b98);color:#fff;padding:30px 20px}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}
+.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;opacity:.8;font-weight:700}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:8px 0}
+header p{margin:8px 0 0;color:#e3ebf7}
+main{padding:24px 0 48px}
+.notice{background:#fff8e8;border:1px solid #f1dfb5;border-radius:12px;padding:12px 15px;color:#684b10;margin-bottom:20px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 26px}
+.metric,.panel,.competition{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.metric{padding:16px}.metric strong{display:block;font-size:28px;line-height:1.15}.metric span{color:var(--muted);font-size:13px}
+h2{font-size:21px;margin:26px 0 12px}
+.competitions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.competition{padding:16px}
+.comp-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.comp-head h3{margin:0;font-size:16px}.code{font-weight:800;color:var(--accent);font-size:13px}
+.small{color:var(--muted);font-size:13px;margin-top:3px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.pill{background:var(--accent2);color:var(--accent);border-radius:20px;padding:5px 9px;font-size:12px;font-weight:650}
+.panel{padding:16px;margin-top:18px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+select,input{font:inherit;border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:#fff;color:var(--ink)}
+.match{padding:13px 0;border-top:1px solid var(--line)}
+.match:first-child{border-top:0}
+.match-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.match-title{font-weight:650}.score{font-weight:800;color:var(--accent);white-space:nowrap}
+.meta{color:var(--muted);font-size:12px;margin-top:3px}
+.empty{color:var(--muted);padding:16px 0}
+footer{color:var(--muted);font-size:12px;padding:20px 0}
+@media(max-width:650px){.metrics{grid-template-columns:1fr 1fr}.competitions{grid-template-columns:1fr}.metric strong{font-size:24px}}
+
+#standings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.standing-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.standing-card h3{margin:0 0 4px;font-size:15px}
+.standing-card .stamp{color:var(--muted);font-size:11px;margin-bottom:10px}
+.standing-card table{width:100%;border-collapse:collapse;font-size:12px}
+.standing-card th,.standing-card td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}
+.standing-card th{color:var(--muted);font-weight:650}
+.standing-card td.num,.standing-card th.num{text-align:right}
+.standing-card tr.is-dtvb{font-weight:750;background:#edf3fb}
+.standing-card .source{display:inline-block;margin-top:9px;font-size:12px}
+@media(max-width:650px){#standings{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Dijon Talant Volley-Ball</div>
+<h1>DTVB STATS</h1>
+<p>Saison 2026–2027 · Résultats et statistiques des compétitions suivies</p>
+</div></header>
+<main class="wrap">
+<div class="notice"><strong>Périmètre des données :</strong> 8 compétitions suivies. PH1, PH3 et PH4 sont volontairement exclues. Les statistiques ne comptent que les scores publiés dans les calendriers publics MatchKOP.</div>
+<section class="metrics" aria-label="Indicateurs généraux">
+<div class="metric"><strong id="totalMatches">—</strong><span>Rencontres importées</span></div>
+<div class="metric"><strong id="playedMatches">—</strong><span>Rencontres avec score</span></div>
+<div class="metric"><strong id="wins">—</strong><span>Victoires DTVB identifiables</span></div>
+</section>
+<h2>Bilan statistique DTVB — 8 compétitions</h2>
+<section id="competitions" class="competitions"><div class="empty">Chargement des données…</div></section>
+
+<section>
+<h2>Classements publiés des championnats</h2>
+<p class="small" style="margin:-6px 0 12px">Classements récupérés automatiquement depuis les pages publiques MatchKOP. Ils sont non officiels et leur date de calcul est indiquée pour chaque poule.</p>
+<div id="standings"></div>
+</section>
+
+<section class="panel">
+<h2 style="margin-top:0">Toutes les rencontres</h2>
+<div class="toolbar">
+<select id="competitionFilter" aria-label="Filtrer par compétition"><option value="">Toutes les compétitions</option></select>
+<input id="search" type="search" placeholder="Rechercher une équipe…" aria-label="Rechercher une équipe">
+</div>
+<div id="matches"><div class="empty">Chargement…</div></div>
+</section>
+<footer>Source : calendriers publics MatchKOP · Les résultats absents ne sont pas estimés. Le bilan DTVB par compétition compte uniquement les scores dont le côté DTVB peut être identifié. Le ratio de sets est calculé par sets gagnés divisés par sets perdus. Ce bilan n'est pas le classement officiel du championnat. Données mises à jour lors de l'exécution de l'importateur.</footer>
+</main>
+<script>
+const allowed = [
+ ["PNF","Pré-nationale féminine"],
+ ["RFA","Régionale féminine — Poule A"],
+ ["Départemental féminin 1","Départemental féminin — équipe 1"],
+ ["Départemental féminin 2","Départemental féminin — équipe 2"],
+ ["DMA","Départemental masculin — Poule A"],
+ ["RMA","Régionale masculine — Poule A"],
+ ["DMB","Départemental masculin — Poule B"],
+ ["F8B","M18 féminin Access"]
+];
+let events = [];
+const $ = id => document.getElementById(id);
+function dateLabel(value){
+  if(!value) return "Date non précisée";
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? value : new Intl.DateTimeFormat("fr-FR",{dateStyle:"medium",timeStyle:"short"}).format(d);
+}
+function hasScore(e){return Number.isInteger(e.home_score)&&Number.isInteger(e.away_score)}
+function matchSides(e){
+  if(!hasScore(e)) return null;
+  const s=e.summary||"";
+  const hs=String(e.home_score), as=String(e.away_score);
+  const re=new RegExp("\\s+"+hs+"\\s*[–-]\\s*"+as+"\\s+");
+  const m=re.exec(s);
+  if(!m) return null;
+  return {home:s.slice(0,m.index).trim(), away:s.slice(m.index+m[0].length).trim()};
+}
+function clubResult(e){
+  const sides=matchSides(e);
+  if(!sides) return null;
+  const homeIsClub=/dijon talant volley-ball|dtvb/i.test(sides.home);
+  const awayIsClub=/dijon talant volley-ball|dtvb/i.test(sides.away);
+  if(homeIsClub===awayIsClub) return null;
+  const a=e.home_score, b=e.away_score;
+  return homeIsClub ? (a>b?"V":a<b?"D":"N") : (b>a?"V":b<a?"D":"N");
+}
+function statsFor(list){
+  const scored=list.filter(hasScore);
+  let wins=0, losses=0, draws=0, setsFor=0, setsAgainst=0, identifiable=0;
+  for(const e of scored){
+    const sides=matchSides(e);
+    if(!sides) continue;
+    const homeIsClub=/dijon talant volley-ball|dtvb/i.test(sides.home);
+    const awayIsClub=/dijon talant volley-ball|dtvb/i.test(sides.away);
+    if(homeIsClub===awayIsClub) continue;
+    identifiable++;
+    const sf=homeIsClub?e.home_score:e.away_score;
+    const sa=homeIsClub?e.away_score:e.home_score;
+    setsFor+=sf; setsAgainst+=sa;
+    if(sf>sa) wins++; else if(sf<sa) losses++; else draws++;
+  }
+  const ratio = setsAgainst > 0 ? (setsFor / setsAgainst) : null;
+  return {played:identifiable,wins,losses,draws,setsFor,setsAgainst,ratio};
+}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+let publishedStandings = [];
+function renderStandings(){
+  $("standings").innerHTML=publishedStandings.map(group=>{
+    const rows=group.rows.map(row=>{
+      const isDtvb=/dijon talant|dtvb/i.test(row.team);
+      return `<tr class="${isDtvb?'is-dtvb':''}"><td>${escapeHtml(row.rank)}</td><td>${escapeHtml(row.team)}</td><td class="num">${row.played}</td><td class="num">${row.wins}</td><td class="num">${row.losses}</td></tr>`;
+    }).join("");
+    return `<article class="standing-card"><h3>${escapeHtml(group.code)} — ${escapeHtml(group.name)}</h3><div class="stamp">Classement MatchKOP calculé le ${escapeHtml(group.calculated_at)}</div><table><thead><tr><th>Rang</th><th>Équipe</th><th class="num">J</th><th class="num">V</th><th class="num">D</th></tr></thead><tbody>${rows}</tbody></table><a class="source" href="${escapeHtml(group.url)}" target="_blank" rel="noopener">Source du classement</a></article>`;
+  }).join("") || '<div class="empty">Aucun classement disponible pour le moment.</div>';
+}
+async function loadStandings(){
+  try{
+    const response=await fetch("data/standings.json?refresh="+Date.now());
+    if(!response.ok) throw new Error("Fichier standings.json introuvable");
+    const data=await response.json();
+    publishedStandings=Array.isArray(data.competitions)?data.competitions:[];
+    renderStandings();
+  }catch(error){
+    $("standings").innerHTML='<div class="empty">Classements non disponibles. Lance actualiser_classements_dtvb.py puis recharge cette page.</div>';
+  }
+}
+
+function render(){
+  const selected=events.filter(e=>allowed.some(([code])=>e.competition===code));
+  $("totalMatches").textContent=selected.length;
+  $("playedMatches").textContent=selected.filter(hasScore).length;
+  $("wins").textContent=selected.filter(e=>clubResult(e)==="V").length;
+  $("competitions").innerHTML=allowed.map(([code,label])=>{
+    const list=selected.filter(e=>e.competition===code);
+    const st=statsFor(list);
+    return `<article class="competition"><div class="comp-head"><div><div class="code">${code}</div><h3>${label}</h3></div></div><div class="pills"><span class="pill">${list.length} rencontre(s)</span><span class="pill">${st.played} match(s) analysable(s)</span></div><div class="small">${st.wins} victoire(s) · ${st.losses} défaite(s) · ${st.draws} nul(s)</div><div class="small">Sets : ${st.setsFor} gagnés / ${st.setsAgainst} perdus</div><div class="small">Ratio de sets : ${st.ratio===null?"—":st.ratio.toFixed(2)}</div></article>`;
+  }).join("");
+  renderStandings();
+  $("competitionFilter").innerHTML='<option value="">Toutes les compétitions</option>'+allowed.map(([code,label])=>`<option value="${code}">${code} — ${label}</option>`).join("");
+  renderMatches();
+}
+function renderMatches(){
+  const filter=$("competitionFilter").value, q=$("search").value.trim().toLocaleLowerCase("fr");
+  const list=events.filter(e=>allowed.some(([code])=>e.competition===code))
+    .filter(e=>(!filter||e.competition===filter)&&(!q||`${e.summary} ${e.description}`.toLocaleLowerCase("fr").includes(q)))
+    .sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  $("matches").innerHTML=list.length?list.map(e=>{
+    const score=hasScore(e)?`${e.home_score} – ${e.away_score}`:"Score non publié";
+    const comp=allowed.find(([code])=>code===e.competition);
+    return `<div class="match"><div class="match-top"><div class="match-title">${escapeHtml(e.summary)}</div><div class="score">${score}</div></div><div class="meta">${dateLabel(e.date)} · ${comp?comp[0]:""}</div>${e.match_url?`<div class="meta"><a href="${escapeHtml(e.match_url)}" target="_blank" rel="noopener">Voir la fiche du match</a></div>`:""}</div>`;
+  }).join(""):'<div class="empty">Aucune rencontre ne correspond à ce filtre.</div>';
+}
+$("competitionFilter").addEventListener("change",renderMatches);
+$("search").addEventListener("input",renderMatches);
+loadStandings();
+fetch("data/matches_multi.json").then(r=>{if(!r.ok)throw new Error("Fichier de données introuvable");return r.json();}).then(data=>{
+  events=Array.isArray(data.events)?data.events:[];
+  render();
+}).catch(err=>{
+  $("competitions").innerHTML='<div class="empty">Impossible de charger les données. Vérifie que le fichier data/matches_multi.json existe et relance le serveur local.</div>';
+  $("matches").innerHTML=`<div class="empty">${escapeHtml(err.message)}</div>`;
+});
+</script>
+</body></html>
