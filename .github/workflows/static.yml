@@ -37,8 +37,8 @@ jobs:
           pip install -r requirements.txt
           pip install beautifulsoup4 requests
 
-      - name: Importer les calendriers
-        run: python importer_multi_dtvb.py
+     # - name: Importer les calendriers
+     # run: python importer_multi_dtvb.py
 
       - name: Actualiser les classements
         run: python actualiser_classements_dtvb.py
